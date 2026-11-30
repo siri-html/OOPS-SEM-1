@@ -1,0 +1,36 @@
+OUTPUT:
+MINI FILE SYSTEM SIMULATOR
+
+1. Add File
+2. Display Files
+3. Exit
+
+Enter your choice: 1
+
+Enter File Name: image.png
+Enter File Size (KB): 350
+
+File record added successfully.
+
+Enter your choice: 1
+
+Enter File Name: report.docx
+Enter File Size (KB): 450
+
+File record added successfully.
+
+Enter your choice: 2
+
+--- File System Records ---
+
+File Name : image.png
+File Size : 350 KB
+--------------------------
+
+File Name : report.docx
+File Size : 450 KB
+--------------------------
+
+Enter your choice: 3
+
+Exiting File System Simulator...
